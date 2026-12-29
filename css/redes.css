@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.no-margin{
+    margin: 0;
+}
+
+.header{
+    align-items: center;
+    background-image: url(../img/banners/networks-banner.webp);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 50rem;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.header::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    inset: 0;
+    z-index: -1;
+
+}
+
+.header__text{
+    margin-top: 10rem;
+}
+
+.header__text h2{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+}
+
+.bar{
+    display: flex;
+    margin-top: 0;
+    justify-content: space-between;
+    gap: 1;
+    width: 100%;
+    padding: 4rem;
+    align-items: center;
+}
+
+.nav{
+    background-color: transparent;
+}
+
+.logo{
+    color: white;
+    font-size: 2rem;
+}
+
+.nav-list{
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-list li a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-list li a:hover{
+    text-decoration: underline;
+    transition: 0.5s;
+}
+.open-menu,
+.close-menu{/*Hidden out movile*/
+    display: none;
+    background-color: transparent;
+}
+
+@media screen and (max-width: 768px){
+    .open-menu,
+    .close-menu{
+        display: block;
+        border: none;
+    }
+
+    .open-menu,
+    .close-menu{
+        color: white;
+    }
+
+    .nav{
+        opacity: 0;
+        visibility: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background-color: black;
+        padding: 2rem;
+        box-shadow: 0 0 0 100vmax rgba(0,0, 0, .5);
+    }
+
+    .nav.visible{/*Use the visible class for show the nav*/
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-list{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-list li a{
+        color: white;
+    }
+}
+
+.container{
+    max-width: min(90%, 120rem);
+    margin: 0 auto;
+}
