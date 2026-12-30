@@ -5,6 +5,17 @@
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+
 .no-margin{
     margin: 0;
 }
@@ -169,14 +180,28 @@
 }
 
 .article{
+    display: inline-block;
     border: solid black;
     width: auto;
     height: 30rem;
     margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.article__image {
+    width: 3rem;
+    height: 2rem;
+}
+
+.read-button{
+    text-transform: uppercase;
+    padding: 0.5rem 1rem;
+    color: white;
+    text-decoration: underline;
+    background-color: black;
 }
 
 .footer{
     background-color: black;
     color: white;
-
 }
