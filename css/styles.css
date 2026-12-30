@@ -9,6 +9,10 @@
     margin: 0;
 }
 
+.text-center{
+    text-align: center;
+}
+
 .header{
     align-items: center;
     background-image: url(../img/banners/principal-banner.jpg);
@@ -145,8 +149,15 @@
 /*Principal content*/
 
 .container{
-    max-width: min(90%, 120rem);
-    margin: 0 auto;
+    max-width: min(90%, 80rem);
+    margin: 1rem auto;
+}
+
+.blog{
+    margin: 1rem auto;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
 }
 
 @media(min-width: 768px){
@@ -159,6 +170,13 @@
 
 .article{
     border: solid black;
-    width: 25rem;
+    width: auto;
     height: 30rem;
+    margin-bottom: 1rem;
+}
+
+.footer{
+    background-color: black;
+    color: white;
+
 }
