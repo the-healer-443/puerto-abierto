@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .no-margin{
@@ -33,11 +34,10 @@
 }
 
 .header__text{
-    margin-top: 10rem;
+    margin-top: 12rem;
 }
 
 .header__text h2{
-    font-family: 'Times New Roman', Times, serif;
     text-align: center;
     color: white;
     font-size: 3rem;
