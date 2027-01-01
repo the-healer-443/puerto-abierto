@@ -9,6 +9,10 @@
     margin: 0;
 }
 
+.text-center{
+    text-align: center;
+}
+
 .header{
     align-items: center;
     background-image: url(../img/banners/networks-banner.webp);
@@ -77,6 +81,10 @@
     text-decoration: underline;
     transition: 0.5s;
 }
+
+.navbar-icon{
+    color: white;
+}
 .open-menu,
 .close-menu{/*Hidden out movile*/
     display: none;
@@ -126,7 +134,53 @@
     }
 }
 
-.container{
-    max-width: min(90%, 120rem);
+/*Principal content*/
+
+.blog{
+    display: grid;
+    max-width: min(55%, 120rem);
     margin: 0 auto;
+    justify-content: center;
+    column-gap: 2rem;
+}
+
+.article{
+    width: 20rem;
+}
+
+@media(min-width: 768px){
+    .blog{
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+    }
+}
+
+.article{
+    display: inline-block;
+    border: solid black;
+    width: auto;
+    height: 30rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.article__image {
+    max-width: 100%;
+}
+
+.read-button{
+    text-transform: uppercase;
+    padding: 0.5rem 1rem;
+    color: white;
+    text-decoration: underline;
+    background-color: black;
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    padding: 2rem;
 }
